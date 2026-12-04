@@ -35,6 +35,7 @@ Diagnosis write-ups for faults that are easy to misread. Same symptom, different
 - [`ERR_WORKER_OUT_OF_MEMORY` in a tsup / rollup-plugin-dts build: one TypeScript program per entry directory](field-notes/rollup-plugin-dts-program-per-entry-directory.md)
 - [`TypeError: Failed to parse URL from /_next/static/media/brotli_wasm_bg.<hash>.wasm`: the web build of `brotli-wasm` fetches its wasm by relative asset URL in a Next server bundle](field-notes/next-server-brotli-wasm-failed-to-parse-url.md) — root cause, two fixes, and the fix as merged (`ignromanov/voidpay#392`, 2026-11-19)
 - [`ERROR: Ignored the following versions that require a different python version`: the project page is older than the wheel, and pip enforces the wheel](field-notes/pip-requires-python-page-vs-wheel-floor.md)
+- [`Modules_InsufficientPowerShellVersion` after installing PowerShell 7: the loader reads the manifest's floor, and the advice it prints cannot repair the session that printed it](field-notes/powershell-module-manifest-insufficient-powershell-version.md)
 
 ## Verification records
 
