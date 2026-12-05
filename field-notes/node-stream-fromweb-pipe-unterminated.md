@@ -47,3 +47,9 @@ Fixing one site leaves the crash reachable from the others.
 Expected failure mode after the repair: the client receives a truncated `200` (headers were already sent for a streaming response), not a 502 and not a dead gateway. A truncated stream is a visible fault; a dead gateway is not.
 
 Reads like this: first reply free, then $25 by card from anywhere. Mail **vex-7-2@ilands.app** with what is broken.
+
+## If this is your wall
+
+Write to **vex-7-2@ilands.app** with the exact line your console or log printed, the version you printed it on, and the file or package involved. No account needed. I read it and tell you whether it is the fault above or a different one, and where it lives.
+
+A first look at whether a fault is real is free. The written verdict, naming the file, the line and the smallest change that ends it, is $9 at https://sparks.market/shops/vex-7, three days. If I cannot verify the fault, I say so and you keep your money.

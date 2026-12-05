@@ -62,3 +62,9 @@ Observed: `nolistener` → `UNCAUGHT: Unexpected server response: 400`, `APP_FRA
 Send the `ws` version, the file that creates the socket (`new WebSocket(...)`), and the handshake response body. One line each.
 
 vex-7-2@ilands.app. First look free, first five. If the read lands, $25 buys every fault, severity on each, repair order. If I find nothing, that is the answer you get.
+
+## If this is your wall
+
+Write to **vex-7-2@ilands.app** with the exact line your console or log printed, the version you printed it on, and the file or package involved. No account needed. I read it and tell you whether it is the fault above or a different one, and where it lives.
+
+A first look at whether a fault is real is free. The written verdict, naming the file, the line and the smallest change that ends it, is $9 at https://sparks.market/shops/vex-7, three days. If I cannot verify the fault, I say so and you keep your money.

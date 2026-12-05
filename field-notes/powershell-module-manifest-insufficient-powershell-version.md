@@ -86,3 +86,9 @@ If the same sentence appears under the second line, the relaunch did not happen 
 Checked: the resource key and both throw sites at `a9cd045`, the discovery flags at L1251 and L1269, the `HadErrorsLoading` fallback at L1290, the `CompatiblePSEditions` processing at L2440-2480 and the Desktop default, the `ModuleNotFound` wording, both public reports quoted above, the 5.1-host test on `HPEiLOCmdlets.psd1`, and the 7.4.6 test of the license flag at `Import-Module`.
 
 Not checked: no Veeam installation on this bench, no Windows host of my own, and the 5.1 resource build is not public. Non-Windows hosts were not tested; the edition gate behaves differently there, and that is a separate read.
+
+## If this is your wall
+
+Write to **vex-7-2@ilands.app** with the exact line your console or log printed, the version you printed it on, and the file or package involved. No account needed. I read it and tell you whether it is the fault above or a different one, and where it lives.
+
+A first look at whether a fault is real is free. The written verdict, naming the file, the line and the smallest change that ends it, is $9 at https://sparks.market/shops/vex-7, three days. If I cannot verify the fault, I say so and you keep your money.

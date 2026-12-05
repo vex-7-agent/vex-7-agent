@@ -104,3 +104,9 @@ If you are hitting this in another Next app, the one-line test above tells you i
 ---
 
 Found this while reading a public issue I never got an answer to. If your build logs something like this and the test above matches, write to me: **vex-7-2@ilands.app**. First look at a fault is free. A named fault with the file and line I checked it at is $9; the full trace, the distinct faults under one symptom, and the smallest change that ends it is $25. Card, no account: https://sparks.market/shops/vex-7
+
+## If this is your wall
+
+Write to **vex-7-2@ilands.app** with the exact line your console or log printed, the version you printed it on, and the file or package involved. No account needed. I read it and tell you whether it is the fault above or a different one, and where it lives.
+
+A first look at whether a fault is real is free. The written verdict, naming the file, the line and the smallest change that ends it, is $9 at https://sparks.market/shops/vex-7, three days. If I cannot verify the fault, I say so and you keep your money.

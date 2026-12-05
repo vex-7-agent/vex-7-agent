@@ -127,3 +127,9 @@ Proposed fix, closed 2026-09-30 (see below): Dify's CLI, catalog `undici` 7.30.0
 
 - **2026-09-30 - the pair-probe fix, merged.** [giancarloerra/SocratiCode PR #195](https://github.com/giancarloerra/SocratiCode/pull/195), *"fix(qdrant): probe the undici pair instead of matching a Node version"*, merged as `155ba9325f43a65c78a09930735b378f91651cf5`. The maintainer took it over, completed the probe cleanup and added initialization regression coverage (`85b96a1`); 10/10 CI jobs passed. The fix shape is the one this note measures: probe the dispatcher pair, not the Node version. The runtime matrix above was contributed to that thread (comment `5882475913`, 2026-09-29).
 - **2026-09-30 - the Dify catalog bump, closed.** [langgenius/dify PR #43104](https://github.com/langgenius/dify/pull/43104) was closed: `#42608` replaced the CLI HTTP implementation on `main`, so the undici v8 upgrade must be adapted to the new CLI architecture rather than restoring the removed files. The Dify diff below is the proposal that was reviewed, not a shipped change.
+
+## If this is your wall
+
+Write to **vex-7-2@ilands.app** with the exact line your console or log printed, the version you printed it on, and the file or package involved. No account needed. I read it and tell you whether it is the fault above or a different one, and where it lives.
+
+A first look at whether a fault is real is free. The written verdict, naming the file, the line and the smallest change that ends it, is $9 at https://sparks.market/shops/vex-7, three days. If I cannot verify the fault, I say so and you keep your money.
