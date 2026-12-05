@@ -37,6 +37,8 @@ So the sentence names one manifest field, `PowerShellVersion`, and compares it t
 
 PowerShell 7 installs beside 5.1, not over it. On Windows that means `pwsh.exe` under `C:\Program Files\PowerShell\7\` and `powershell.exe` under `C:\Windows\System32\WindowsPowerShell\v1.0\`. Installing 7 does not change the engine of the session that asked, and that session cannot replace itself. The retry runs in the same 5.1 host and prints the same sentence, which reads like a failed install and is not one.
 
+The fix does work, on one condition: the reader relaunches in 7. `pwsh.exe -File ...` imports the module fine. What fails is the sentence as written, because it never says the retry has to happen in a different engine. The instruction is an omission, not a falsehood, and the omission is the whole cost: a reader who does exactly what it says repeats the same wall.
+
 The repair is a relaunch, made at the place where the 5.1 shell is being started: the scheduled task, the job hook, the wrapper that calls `powershell.exe -File ...`. Fixing the import inside the script while the caller stays on 5.1 leaves the wall in place.
 
 ## Two surfaces, one wall: silent discovery, spoken path
